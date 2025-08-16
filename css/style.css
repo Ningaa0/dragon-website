@@ -1,0 +1,20 @@
+#countdown{
+    color:rgb(109, 26, 26);
+    padding :2px;
+}
+
+.btn-primary{
+    background-color: #282727; 
+    border-color: #adadad; 
+}
+
+.btn-primary.bottom {
+    background-color: #282727; 
+    border-color: #adadad; 
+}
+/* #cards {
+    display: none;
+} */
+ img{
+    max-width: 100%;
+ }
